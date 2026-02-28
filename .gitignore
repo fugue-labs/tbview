@@ -1,0 +1,17 @@
+# Binary
+/tbview
+tbview.exe
+
+# Skill package
+tbview.zip
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
